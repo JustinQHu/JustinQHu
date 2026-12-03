@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 
 # Hi, I'm Justin 
 
-I am a professional software engineer with about 6 years of experience, previously working at companies like *Huawei* and *Nokia*
+A professional with 10+ years of experience in software engineering across domains: Web Development, Distributed Systems, Data Streaming, 4G/5G, VoIP, and AI/ML. Proven leadership with strong experience in strategy, business acumen, engineering management, agile project management, and cybersecurity. A lifetime learner and continuous improver.
 
 ## My Experience
   1. Web Development 
@@ -39,6 +39,7 @@ I am a professional software engineer with about 6 years of experience, previous
 ![Django](https://img.shields.io/badge/-Django-green?tyle=flat-square&logo=Django)
 ![Spring](https://img.shields.io/badge/-Spring-yellow?tyle=flat-square&logo=Spring)
 ![React](https://img.shields.io/badge/-React-informational?tyle=flat-square&logo=React)
+![Vue](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
 ![jQuery](https://img.shields.io/badge/-jQuery-blue?tyle=flat-square&logo=jQuery)
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-brightgreen?tyle=flat-square&logo=PostgreSQL)
 ![Redic](https://img.shields.io/badge/-Redis-9cf?tyle=flat-square&logo=Redis)
